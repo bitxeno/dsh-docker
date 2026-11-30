@@ -43,6 +43,7 @@ RUN mkdir -p "$GOPATH/bin" /root/.cargo/bin \
 RUN set -eux; \
     apt-get update; \
     apt-get install -y --no-install-recommends \
+      build-essential \
       bash \
       ca-certificates \
       curl \
